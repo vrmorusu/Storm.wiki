@@ -30,6 +30,9 @@ Now its time to test it...
 * Navigate to StormTest/apache-storm-x.x.0/examples/storm-starter
 * Issue below commands to build storm-starter example:
     + mvn package
+* Submit topology by adding storm-started-*.jar file to the storm cluster:
+    + `./storm jar StormTest/apache-storm-x.x.0/examples/storm-starter/target/storm-starter-*.jar org.apache.storm.starter.ExclamationTopology -local`
+* Run the test
     + mvn test
 * Following test results should be seen:
 
