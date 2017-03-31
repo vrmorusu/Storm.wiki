@@ -47,7 +47,9 @@ Tests run: 226, Failures: 0, Errors: 0, Skipped: 0
 
 
 ***
-
+Other useful links:
+http://www.thecloudavenue.com/2013/11/InstallingAndConfiguringStormOnUbuntu.html
+https://github.com/apache/storm/tree/master/examples/storm-starter
 
 
 
